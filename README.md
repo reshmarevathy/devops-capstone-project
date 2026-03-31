@@ -132,6 +132,8 @@ Licensed under the Apache License. See [LICENSE](LICENSE)
 
 # devops-capstone-project
 
-This is my DevOps capstone project repository.
+This project is a customer accounts microservices for an e-commerce platform.
+
+It supports creating, reading, updating, deleting, and listing customer accounts using REST APIs.
 
 ## <h3 align="center"> © IBM Corporation 2022. All rights reserved. <h3/>
