@@ -130,4 +130,8 @@ You can now perform Tekton development locally, just like in the Cloud IDE lab e
 
 Licensed under the Apache License. See [LICENSE](LICENSE)
 
+# devops-capstone-project
+
+This is my DevOps capstone project repository.
+
 ## <h3 align="center"> © IBM Corporation 2022. All rights reserved. <h3/>
